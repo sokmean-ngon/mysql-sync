@@ -14,6 +14,12 @@ Verify image:
 docker images | grep mysql-migration-toolkit
 ```
 
+Example:
+
+```bash
+docker run -it --rm --env-file .env --name mysql-sync mysql-sync:01 python verify.py
+```
+
 ---
 
 # Common Environment Variables
